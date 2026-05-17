@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large data files
+seizure_prediction/data/*.npz
+seizure_prediction/data/*.csv
+seizure_prediction/data/Epileptic Seizure Recognition.csv
+
+# Images (dont add the image, per user request)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+seizure_prediction/results/*.png
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
